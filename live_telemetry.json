@@ -1,18 +1,41 @@
 {
-  "updated_at": "2026-11-30 05:15:54",
+  "updated_at": "2026-11-30 09:15:54",
   "accounts": {
     "53060439": {
       "login": 53060439,
       "currency": "EUR",
       "initial_deposit": 50200.0,
-      "balance": 51214.47,
-      "equity": 51486.75,
-      "closed_pl": 1014.470000000001,
-      "total_pl": 1286.75,
-      "roi_pct": 2.563247011952191,
-      "floating_pl": 272.28,
-      "open_count": 2,
+      "balance": 51361.24,
+      "equity": 51585.17,
+      "closed_pl": 1161.2400000000011,
+      "total_pl": 1385.1699999999983,
+      "roi_pct": 2.759302788844618,
+      "floating_pl": 223.93,
+      "open_count": 1,
       "trades": [
+        {
+          "pos_id": 2129005338,
+          "time_raw": 1796032808,
+          "time": "2026-11-30 08:00",
+          "symbol": "GBPUSD",
+          "bot": "FinBot GBPUSD H1",
+          "type": "SELL",
+          "volume": 0.62,
+          "price_open": 1.31016,
+          "price_close": 1.3075,
+          "sl": null,
+          "tp": null,
+          "profit": 144.75,
+          "profit_str": "+144.75 EUR",
+          "status": "FECHADA",
+          "ticket": "1714699733",
+          "magic": 555123,
+          "week_key": "2026-W49",
+          "week_label": "Semana 49 (30/Nov - 04/Dec 2026)",
+          "month_key": "2026-11",
+          "running_balance": 51361.24,
+          "running_equity": 51361.24
+        },
         {
           "pos_id": 2130269962,
           "time_raw": 1795995130,
@@ -60,27 +83,6 @@
           "running_equity": 51475.43
         },
         {
-          "time": "2026-11-27 17:00",
-          "symbol": "GBPUSD",
-          "bot": "FinBot GBPUSD H1",
-          "type": "SELL",
-          "volume": 0.62,
-          "price_open": 1.31016,
-          "price_close": null,
-          "sl": 1.3146900000000001,
-          "tp": 1.29851,
-          "profit": 85.71,
-          "profit_str": "+85.71 EUR",
-          "running_balance": 51214.47,
-          "running_equity": 51486.75,
-          "status": "ABERTA",
-          "ticket": "2129005338",
-          "magic": 555123,
-          "week_key": "2026-W48",
-          "week_label": "Semana 48 (23/Nov - 27/Nov 2026)",
-          "time_raw": 1795806000
-        },
-        {
           "pos_id": 2128624165,
           "time_raw": 1795804425,
           "time": "2026-11-27 16:33",
@@ -113,10 +115,10 @@
           "price_close": null,
           "sl": 3.2275,
           "tp": null,
-          "profit": 186.57,
-          "profit_str": "+186.57 EUR",
-          "running_balance": 51214.47,
-          "running_equity": 51486.75,
+          "profit": 223.93,
+          "profit_str": "+223.93 EUR",
+          "running_balance": 51361.24,
+          "running_equity": 51585.17,
           "status": "ABERTA",
           "ticket": "2128362078",
           "magic": 222260,
@@ -13002,6 +13004,15 @@
           "total_profit": 2797.94
         },
         {
+          "bot": "FinBot GBPUSD H1",
+          "magic": 555123,
+          "trades": 12,
+          "wins": 9,
+          "win_rate": 75.0,
+          "avg_profit": 110.19,
+          "total_profit": 1322.23
+        },
+        {
           "bot": "Donchian Slow NatGas H1",
           "magic": 222260,
           "trades": 32,
@@ -13018,15 +13029,6 @@
           "win_rate": 60.0,
           "avg_profit": 26.54,
           "total_profit": 1194.47
-        },
-        {
-          "bot": "FinBot GBPUSD H1",
-          "magic": 555123,
-          "trades": 11,
-          "wins": 8,
-          "win_rate": 72.7,
-          "avg_profit": 107.04,
-          "total_profit": 1177.48
         },
         {
           "bot": "FinBot EURUSD H1",
@@ -13302,9 +13304,11 @@
       "top_5": {
         "week": {
           "bots": [
+            "FinBot GBPUSD H1",
             "Donchian Slow BTCUSD H1"
           ],
           "profits": [
+            144.75,
             -107.31
           ]
         },
@@ -13319,7 +13323,7 @@
           "profits": [
             2133.03,
             1853.47,
-            1200.71,
+            1345.46,
             899.98,
             664.58
           ]
@@ -13328,26 +13332,28 @@
           "bots": [
             "VolSqueeze XAGUSD M15",
             "VolSqueeze Gold XAUUSD M15",
+            "FinBot GBPUSD H1",
             "Donchian Slow NatGas H1",
-            "Donchian H1 XAGUSD",
-            "FinBot GBPUSD H1"
+            "Donchian H1 XAGUSD"
           ],
           "profits": [
             2926.08,
             2797.94,
+            1322.23,
             1277.84,
-            1194.47,
-            1177.48
+            1194.47
           ]
         }
       },
       "bottom_5": {
         "week": {
           "bots": [
-            "Donchian Slow BTCUSD H1"
+            "Donchian Slow BTCUSD H1",
+            "FinBot GBPUSD H1"
           ],
           "profits": [
-            -107.31
+            -107.31,
+            144.75
           ]
         },
         "month": {
