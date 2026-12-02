@@ -1,18 +1,41 @@
 {
-  "updated_at": "2026-12-01 21:15:53",
+  "updated_at": "2026-12-02 01:15:54",
   "accounts": {
     "53060439": {
       "login": 53060439,
       "currency": "EUR",
       "initial_deposit": 50200.0,
-      "balance": 51734.82,
-      "equity": 51597.2,
-      "closed_pl": 1534.8200000000013,
-      "total_pl": 1397.199999999997,
-      "roi_pct": 2.7832669322709105,
-      "floating_pl": -137.62,
-      "open_count": 3,
+      "balance": 51475.13,
+      "equity": 51555.42,
+      "closed_pl": 1275.1300000000012,
+      "total_pl": 1355.4199999999983,
+      "roi_pct": 2.7000398406374466,
+      "floating_pl": 80.29,
+      "open_count": 2,
       "trades": [
+        {
+          "pos_id": 2135291663,
+          "time_raw": 1796176180,
+          "time": "2026-12-01 23:49",
+          "symbol": "XAGUSD",
+          "bot": "FinBot XAGUSD H1",
+          "type": "BUY",
+          "volume": 0.34,
+          "price_open": 43.789,
+          "price_close": 42.968,
+          "sl": null,
+          "tp": null,
+          "profit": -260.8,
+          "profit_str": "-260.80 EUR",
+          "status": "FECHADA",
+          "ticket": "1719356811",
+          "magic": 666123,
+          "week_key": "2026-W49",
+          "week_label": "Semana 49 (30/Nov - 04/Dec 2026)",
+          "month_key": "2026-12",
+          "running_balance": 51477.25,
+          "running_equity": 51477.25
+        },
         {
           "pos_id": 2136741169,
           "time_raw": 1796154664,
@@ -46,10 +69,10 @@
           "price_close": null,
           "sl": 3661.19,
           "tp": 3403.42,
-          "profit": -4.61,
-          "profit_str": "-4.61 EUR",
-          "running_balance": 51734.82,
-          "running_equity": 51597.2,
+          "profit": 44.92,
+          "profit_str": "+44.92 EUR",
+          "running_balance": 51475.13,
+          "running_equity": 51555.42,
           "status": "ABERTA",
           "ticket": "2136847506",
           "magic": 777123,
@@ -67,10 +90,10 @@
           "price_close": null,
           "sl": 1.30661,
           "tp": 1.29048,
-          "profit": 53.97,
-          "profit_str": "+53.97 EUR",
-          "running_balance": 51734.82,
-          "running_equity": 51597.2,
+          "profit": 35.37,
+          "profit_str": "+35.37 EUR",
+          "running_balance": 51475.13,
+          "running_equity": 51555.42,
           "status": "ABERTA",
           "ticket": "2136740330",
           "magic": 555123,
@@ -146,27 +169,6 @@
           "month_key": "2026-12",
           "running_balance": 51698.15,
           "running_equity": 51698.15
-        },
-        {
-          "time": "2026-12-01 07:00",
-          "symbol": "XAGUSD",
-          "bot": "FinBot XAGUSD H1",
-          "type": "BUY",
-          "volume": 0.34,
-          "price_open": 43.789,
-          "price_close": null,
-          "sl": 42.968,
-          "tp": 47.477,
-          "profit": -186.98,
-          "profit_str": "-186.98 EUR",
-          "running_balance": 51734.82,
-          "running_equity": 51597.2,
-          "status": "ABERTA",
-          "ticket": "2135291663",
-          "magic": 666123,
-          "week_key": "2026-W49",
-          "week_label": "Semana 49 (30/Nov - 04/Dec 2026)",
-          "time_raw": 1796115630
         },
         {
           "pos_id": 2135179279,
@@ -13293,15 +13295,6 @@
           "total_profit": 630.43
         },
         {
-          "bot": "FinBot XAGUSD H1",
-          "magic": 666123,
-          "trades": 9,
-          "wins": 5,
-          "win_rate": 55.6,
-          "avg_profit": 69.89,
-          "total_profit": 629.02
-        },
-        {
           "bot": "Donchian Slow BTCUSD H1",
           "magic": 111260,
           "trades": 46,
@@ -13318,6 +13311,15 @@
           "win_rate": 71.4,
           "avg_profit": 23.25,
           "total_profit": 488.19
+        },
+        {
+          "bot": "FinBot XAGUSD H1",
+          "magic": 666123,
+          "trades": 10,
+          "wins": 5,
+          "win_rate": 50.0,
+          "avg_profit": 36.82,
+          "total_profit": 368.22
         },
         {
           "bot": "FinBot Gold XAUUSD H1",
@@ -13549,12 +13551,14 @@
             "ORB GBPUSD M15",
             "ORB EURUSD M15",
             "Donchian Slow NatGas H1",
+            "FinBot XAGUSD H1",
             "FinBot EURUSD M15"
           ],
           "profits": [
             124.32,
             97.25,
             -57.35,
+            -260.8,
             -306.71
           ]
         },
@@ -13579,28 +13583,30 @@
         "week": {
           "bots": [
             "Donchian Slow BTCUSD H1",
+            "FinBot XAGUSD H1",
             "FinBot EURUSD M15",
             "ORB EURUSD M15",
-            "ORB GBPUSD M15",
-            "FinBot GBPUSD H1"
+            "ORB GBPUSD M15"
           ],
           "profits": [
             -354.25,
+            -260.8,
             -26.31,
             97.25,
-            124.32,
-            144.75
+            124.32
           ]
         },
         "month": {
           "bots": [
             "FinBot EURUSD M15",
+            "FinBot XAGUSD H1",
             "Donchian Slow NatGas H1",
             "ORB EURUSD M15",
             "ORB GBPUSD M15"
           ],
           "profits": [
             -306.71,
+            -260.8,
             -57.35,
             97.25,
             124.32
