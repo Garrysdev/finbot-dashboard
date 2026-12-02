@@ -1,18 +1,41 @@
 {
-  "updated_at": "2026-12-02 17:15:56",
+  "updated_at": "2026-12-02 21:15:54",
   "accounts": {
     "53060439": {
       "login": 53060439,
       "currency": "EUR",
       "initial_deposit": 50200.0,
-      "balance": 51485.68,
-      "equity": 51545.53,
-      "closed_pl": 1285.6800000000012,
-      "total_pl": 1345.5299999999988,
-      "roi_pct": 2.6803386454183245,
-      "floating_pl": 59.85,
+      "balance": 51205.75,
+      "equity": 51252.23,
+      "closed_pl": 1005.7500000000011,
+      "total_pl": 1052.2300000000032,
+      "roi_pct": 2.0960756972111616,
+      "floating_pl": 46.48,
       "open_count": 1,
       "trades": [
+        {
+          "pos_id": 2140481119,
+          "time_raw": 1796250501,
+          "time": "2026-12-02 20:28",
+          "symbol": "XNGUSD",
+          "bot": "Donchian Slow NatGas H1",
+          "type": "BUY",
+          "volume": 0.41,
+          "price_open": 3.34,
+          "price_close": 3.266,
+          "sl": null,
+          "tp": null,
+          "profit": -279.93,
+          "profit_str": "-279.93 EUR",
+          "status": "FECHADA",
+          "ticket": "1721659210",
+          "magic": 222260,
+          "week_key": "2026-W49",
+          "week_label": "Semana 49 (30/Nov - 04/Dec 2026)",
+          "month_key": "2026-12",
+          "running_balance": 51207.8,
+          "running_equity": 51207.8
+        },
         {
           "pos_id": 2138705958,
           "time_raw": 1796227177,
@@ -230,10 +253,10 @@
           "price_close": null,
           "sl": 1.30661,
           "tp": 1.29048,
-          "profit": 59.85,
-          "profit_str": "+59.85 EUR",
-          "running_balance": 51485.68,
-          "running_equity": 51545.53,
+          "profit": 46.48,
+          "profit_str": "+46.48 EUR",
+          "running_balance": 51205.75,
+          "running_equity": 51252.23,
           "status": "ABERTA",
           "ticket": "2136740330",
           "magic": 555123,
@@ -13374,11 +13397,11 @@
         {
           "bot": "Donchian Slow NatGas H1",
           "magic": 222260,
-          "trades": 35,
+          "trades": 36,
           "wins": 22,
-          "win_rate": 62.9,
-          "avg_profit": 48.75,
-          "total_profit": 1706.33
+          "win_rate": 61.1,
+          "avg_profit": 39.62,
+          "total_profit": 1426.4
         },
         {
           "bot": "FinBot GBPUSD H1",
@@ -13672,17 +13695,17 @@
       "top_5": {
         "week": {
           "bots": [
-            "Donchian Slow NatGas H1",
             "ORB GBPUSD M15",
             "ORB XAGUSD M15",
             "ORB Gold XAUUSD M15",
+            "Donchian Slow NatGas H1",
             "FinBot GBPUSD H1"
           ],
           "profits": [
-            428.49,
             279.41,
             153.93,
             152.65,
+            148.56,
             144.75
           ]
         },
@@ -13692,14 +13715,14 @@
             "ORB XAGUSD M15",
             "ORB Gold XAUUSD M15",
             "FinBot XAGUSD H1",
-            "Donchian Slow NatGas H1"
+            "FinBot Gold XAUUSD H1"
           ],
           "profits": [
             279.41,
             153.93,
             152.65,
             -11.51,
-            -57.35
+            -103.69
           ]
         },
         "all": {
@@ -13713,7 +13736,7 @@
           "profits": [
             2926.08,
             2797.94,
-            1706.33,
+            1426.4,
             1322.23,
             1194.47
           ]
@@ -13739,16 +13762,16 @@
         "month": {
           "bots": [
             "FinBot EURUSD M15",
+            "Donchian Slow NatGas H1",
             "ORB EURUSD M15",
             "FinBot Gold XAUUSD H1",
-            "Donchian Slow NatGas H1",
             "FinBot XAGUSD H1"
           ],
           "profits": [
             -585.93,
+            -337.28,
             -220.32,
             -103.69,
-            -57.35,
             -11.51
           ]
         },
