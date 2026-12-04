@@ -1,18 +1,62 @@
 {
-  "updated_at": "2026-12-04 13:15:54",
+  "updated_at": "2026-12-04 17:15:54",
   "accounts": {
     "53060439": {
       "login": 53060439,
       "currency": "EUR",
       "initial_deposit": 50200.0,
-      "balance": 51947.49,
-      "equity": 51945.82,
-      "closed_pl": 1747.4900000000011,
-      "total_pl": 1745.8199999999997,
-      "roi_pct": 3.4777290836653383,
-      "floating_pl": -1.67,
+      "balance": 51416.88,
+      "equity": 51471.68,
+      "closed_pl": 1216.8800000000012,
+      "total_pl": 1271.6800000000003,
+      "roi_pct": 2.5332270916334667,
+      "floating_pl": 54.8,
       "open_count": 2,
       "trades": [
+        {
+          "time": "2026-12-04 16:00",
+          "symbol": "XAUUSD",
+          "bot": "FinBot Gold XAUUSD H1",
+          "type": "BUY",
+          "volume": 0.02,
+          "price_open": 3732.88,
+          "price_close": null,
+          "sl": 3671.52,
+          "tp": 3953.77,
+          "profit": 57.54,
+          "profit_str": "+57.54 EUR",
+          "running_balance": 51416.88,
+          "running_equity": 51471.68,
+          "status": "ABERTA",
+          "ticket": "2147715700",
+          "magic": 777123,
+          "week_key": "2026-W49",
+          "week_label": "Semana 49 (30/Nov - 04/Dec 2026)",
+          "time_raw": 1796407200
+        },
+        {
+          "pos_id": 2145709841,
+          "time_raw": 1796398208,
+          "time": "2026-12-04 13:30",
+          "symbol": "GBPUSD",
+          "bot": "VolSqueeze GBPUSD M15",
+          "type": "SELL",
+          "volume": 1.4,
+          "price_open": 1.29589,
+          "price_close": 1.29995,
+          "sl": null,
+          "tp": null,
+          "profit": -535.09,
+          "profit_str": "-535.09 EUR",
+          "status": "FECHADA",
+          "ticket": "1726601842",
+          "magic": 555350,
+          "week_key": "2026-W49",
+          "week_label": "Semana 49 (30/Nov - 04/Dec 2026)",
+          "month_key": "2026-12",
+          "running_balance": 51416.95,
+          "running_equity": 51416.95
+        },
         {
           "pos_id": 2146042489,
           "time_raw": 1796388119,
@@ -46,10 +90,10 @@
           "price_close": null,
           "sl": 53035.94,
           "tp": null,
-          "profit": -128.65,
-          "profit_str": "-128.65 EUR",
-          "running_balance": 51947.49,
-          "running_equity": 51945.82,
+          "profit": 0.62,
+          "profit_str": "+0.62 EUR",
+          "running_balance": 51416.88,
+          "running_equity": 51471.68,
           "status": "ABERTA",
           "ticket": "2146135421",
           "magic": 111260,
@@ -79,27 +123,6 @@
           "month_key": "2026-12",
           "running_balance": 51777.89,
           "running_equity": 51777.89
-        },
-        {
-          "time": "2026-12-04 05:00",
-          "symbol": "GBPUSD",
-          "bot": "VolSqueeze GBPUSD M15",
-          "type": "SELL",
-          "volume": 1.4,
-          "price_open": 1.29589,
-          "price_close": null,
-          "sl": 1.29661,
-          "tp": null,
-          "profit": 125.73,
-          "profit_str": "+125.73 EUR",
-          "running_balance": 51947.49,
-          "running_equity": 51945.82,
-          "status": "ABERTA",
-          "ticket": "2145709841",
-          "magic": 555350,
-          "week_key": "2026-W49",
-          "week_label": "Semana 49 (30/Nov - 04/Dec 2026)",
-          "time_raw": 1796367601
         },
         {
           "pos_id": 2142810453,
@@ -13746,15 +13769,6 @@
           "total_profit": 1089.89
         },
         {
-          "bot": "VolSqueeze GBPUSD M15",
-          "magic": 555350,
-          "trades": 5,
-          "wins": 3,
-          "win_rate": 60.0,
-          "avg_profit": 171.23,
-          "total_profit": 856.13
-        },
-        {
           "bot": "ORB XAGUSD M15",
           "magic": 666300,
           "trades": 12,
@@ -13780,6 +13794,15 @@
           "win_rate": 69.6,
           "avg_profit": 14.99,
           "total_profit": 344.77
+        },
+        {
+          "bot": "VolSqueeze GBPUSD M15",
+          "magic": 555350,
+          "trades": 6,
+          "wins": 3,
+          "win_rate": 50.0,
+          "avg_profit": 53.51,
+          "total_profit": 321.04
         },
         {
           "bot": "FinBot Gold XAUUSD H1",
@@ -14042,34 +14065,34 @@
       "bottom_5": {
         "week": {
           "bots": [
+            "VolSqueeze GBPUSD M15",
             "FinBot EURUSD M15",
             "MeanRev Gold XAUUSD H1",
             "VolSqueeze Gold XAUUSD M15",
-            "MeanRev XAGUSD H1",
-            "FinBot Gold XAUUSD H1"
+            "MeanRev XAGUSD H1"
           ],
           "profits": [
+            -535.09,
             -305.53,
             -288.28,
             -265.27,
-            -264.89,
-            -103.69
+            -264.89
           ]
         },
         "month": {
           "bots": [
             "FinBot EURUSD M15",
+            "VolSqueeze GBPUSD M15",
             "MeanRev Gold XAUUSD H1",
             "VolSqueeze Gold XAUUSD M15",
-            "MeanRev XAGUSD H1",
-            "FinBot Gold XAUUSD H1"
+            "MeanRev XAGUSD H1"
           ],
           "profits": [
             -585.93,
+            -535.09,
             -288.28,
             -265.27,
-            -264.89,
-            -103.69
+            -264.89
           ]
         },
         "all": {
