@@ -1,38 +1,40 @@
 {
-  "updated_at": "2026-12-07 09:15:54",
+  "updated_at": "2026-12-07 13:15:54",
   "accounts": {
     "53060439": {
       "login": 53060439,
       "currency": "EUR",
       "initial_deposit": 50200.0,
-      "balance": 52000.21,
-      "equity": 52259.09,
-      "closed_pl": 1800.2100000000014,
-      "total_pl": 2059.0899999999965,
-      "roi_pct": 4.101772908366527,
-      "floating_pl": 258.88,
-      "open_count": 2,
+      "balance": 51746.34,
+      "equity": 51800.83,
+      "closed_pl": 1546.3400000000013,
+      "total_pl": 1600.8300000000017,
+      "roi_pct": 3.188904382470123,
+      "floating_pl": 54.49,
+      "open_count": 1,
       "trades": [
         {
-          "time": "2026-12-07 06:00",
+          "pos_id": 2151374095,
+          "time_raw": 1796656461,
+          "time": "2026-12-07 13:14",
           "symbol": "BTCUSD",
           "bot": "Donchian Slow BTCUSD H1",
           "type": "BUY",
           "volume": 0.2,
           "price_open": 47803.16,
-          "price_close": null,
-          "sl": 46397.4,
+          "price_close": 46423.9,
+          "sl": null,
           "tp": null,
-          "profit": 145.51,
-          "profit_str": "+145.51 EUR",
-          "running_balance": 52000.21,
-          "running_equity": 52259.09,
-          "status": "ABERTA",
-          "ticket": "2151374095",
+          "profit": -253.87,
+          "profit_str": "-253.87 EUR",
+          "status": "FECHADA",
+          "ticket": "1731219033",
           "magic": 111260,
           "week_key": "2026-W50",
           "week_label": "Semana 50 (07/Dec - 11/Dec 2026)",
-          "time_raw": 1796630400
+          "month_key": "2026-12",
+          "running_balance": 51746.41,
+          "running_equity": 51746.41
         },
         {
           "pos_id": 2149933498,
@@ -136,10 +138,10 @@
           "price_close": null,
           "sl": 3671.52,
           "tp": 3953.77,
-          "profit": 112.78,
-          "profit_str": "+112.78 EUR",
-          "running_balance": 52000.21,
-          "running_equity": 52259.09,
+          "profit": 54.49,
+          "profit_str": "+54.49 EUR",
+          "running_balance": 51746.34,
+          "running_equity": 51800.83,
           "status": "ABERTA",
           "ticket": "2147715700",
           "magic": 777123,
@@ -13816,15 +13818,6 @@
           "total_profit": 1709.11
         },
         {
-          "bot": "Donchian Slow BTCUSD H1",
-          "magic": 111260,
-          "trades": 54,
-          "wins": 35,
-          "win_rate": 64.8,
-          "avg_profit": 31.36,
-          "total_profit": 1693.56
-        },
-        {
           "bot": "FinBot GBPUSD H1",
           "magic": 555123,
           "trades": 13,
@@ -13832,6 +13825,15 @@
           "win_rate": 76.9,
           "avg_profit": 126.57,
           "total_profit": 1645.46
+        },
+        {
+          "bot": "Donchian Slow BTCUSD H1",
+          "magic": 111260,
+          "trades": 55,
+          "wins": 35,
+          "win_rate": 63.6,
+          "avg_profit": 26.18,
+          "total_profit": 1439.69
         },
         {
           "bot": "ORB GBPUSD M15",
@@ -14110,7 +14112,7 @@
             "Donchian Slow BTCUSD H1"
           ],
           "profits": [
-            195.84
+            -58.03
           ]
         },
         "month": {
@@ -14122,7 +14124,7 @@
             "ORB XAGUSD M15"
           ],
           "profits": [
-            1071.93,
+            818.06,
             396.57,
             329.48,
             323.23,
@@ -14134,15 +14136,15 @@
             "VolSqueeze XAGUSD M15",
             "VolSqueeze Gold XAUUSD M15",
             "Donchian Slow NatGas H1",
-            "Donchian Slow BTCUSD H1",
-            "FinBot GBPUSD H1"
+            "FinBot GBPUSD H1",
+            "Donchian Slow BTCUSD H1"
           ],
           "profits": [
             2926.08,
             2532.67,
             1709.11,
-            1693.56,
-            1645.46
+            1645.46,
+            1439.69
           ]
         }
       },
@@ -14152,7 +14154,7 @@
             "Donchian Slow BTCUSD H1"
           ],
           "profits": [
-            195.84
+            -58.03
           ]
         },
         "month": {
