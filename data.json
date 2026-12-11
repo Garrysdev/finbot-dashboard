@@ -1,18 +1,41 @@
 {
-  "updated_at": "2026-12-10 21:16:31",
+  "updated_at": "2026-12-11 01:15:54",
   "accounts": {
     "53060439": {
       "login": 53060439,
       "currency": "EUR",
       "initial_deposit": 50200.0,
-      "balance": 51746.34,
-      "equity": 51666.03,
-      "closed_pl": 1546.3400000000013,
-      "total_pl": 1466.0299999999988,
-      "roi_pct": 2.9203784860557747,
-      "floating_pl": -80.31,
-      "open_count": 1,
+      "balance": 51625.39,
+      "equity": 51625.39,
+      "closed_pl": 1425.3900000000012,
+      "total_pl": 1425.3899999999994,
+      "roi_pct": 2.839422310756971,
+      "floating_pl": 0.0,
+      "open_count": 0,
       "trades": [
+        {
+          "pos_id": 2147715700,
+          "time_raw": 1796952787,
+          "time": "2026-12-10 23:33",
+          "symbol": "XAUUSD",
+          "bot": "FinBot Gold XAUUSD H1",
+          "type": "BUY",
+          "volume": 0.02,
+          "price_open": 3732.88,
+          "price_close": 3671.46,
+          "sl": null,
+          "tp": null,
+          "profit": -121.02,
+          "profit_str": "-121.02 EUR",
+          "status": "FECHADA",
+          "ticket": "1741089891",
+          "magic": 777123,
+          "week_key": "2026-W50",
+          "week_label": "Semana 50 (07/Dec - 11/Dec 2026)",
+          "month_key": "2026-12",
+          "running_balance": 51625.39,
+          "running_equity": 51625.39
+        },
         {
           "pos_id": 2151374095,
           "time_raw": 1796656461,
@@ -127,27 +150,6 @@
           "month_key": "2026-12",
           "running_balance": 51537.68,
           "running_equity": 51537.68
-        },
-        {
-          "time": "2026-12-04 16:00",
-          "symbol": "XAUUSD",
-          "bot": "FinBot Gold XAUUSD H1",
-          "type": "BUY",
-          "volume": 0.02,
-          "price_open": 3732.88,
-          "price_close": null,
-          "sl": 3671.52,
-          "tp": 3953.77,
-          "profit": -80.31,
-          "profit_str": "-80.31 EUR",
-          "running_balance": 51746.34,
-          "running_equity": 51666.03,
-          "status": "ABERTA",
-          "ticket": "2147715700",
-          "magic": 777123,
-          "week_key": "2026-W49",
-          "week_label": "Semana 49 (30/Nov - 04/Dec 2026)",
-          "time_raw": 1796407200
         },
         {
           "pos_id": 2145709841,
@@ -13899,15 +13901,6 @@
           "total_profit": 321.04
         },
         {
-          "bot": "FinBot Gold XAUUSD H1",
-          "magic": 777123,
-          "trades": 20,
-          "wins": 7,
-          "win_rate": 35.0,
-          "avg_profit": 8.54,
-          "total_profit": 170.73
-        },
-        {
           "bot": "Donchian EURUSD M15",
           "magic": 888250,
           "trades": 77,
@@ -13915,6 +13908,15 @@
           "win_rate": 53.2,
           "avg_profit": 1.95,
           "total_profit": 149.89
+        },
+        {
+          "bot": "FinBot Gold XAUUSD H1",
+          "magic": 777123,
+          "trades": 21,
+          "wins": 7,
+          "win_rate": 33.3,
+          "avg_profit": 2.37,
+          "total_profit": 49.71
         },
         {
           "bot": "ORB Gold XAUUSD M15",
@@ -14109,10 +14111,12 @@
       "top_5": {
         "week": {
           "bots": [
-            "Donchian Slow BTCUSD H1"
+            "Donchian Slow BTCUSD H1",
+            "FinBot Gold XAUUSD H1"
           ],
           "profits": [
-            -58.03
+            -58.03,
+            -121.02
           ]
         },
         "month": {
@@ -14151,9 +14155,11 @@
       "bottom_5": {
         "week": {
           "bots": [
+            "FinBot Gold XAUUSD H1",
             "Donchian Slow BTCUSD H1"
           ],
           "profits": [
+            -121.02,
             -58.03
           ]
         },
