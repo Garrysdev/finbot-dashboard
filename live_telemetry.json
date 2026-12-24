@@ -1,18 +1,85 @@
 {
-  "updated_at": "2026-12-24 09:15:54",
+  "updated_at": "2026-12-24 13:15:54",
   "accounts": {
     "53060439": {
       "login": 53060439,
       "currency": "EUR",
       "initial_deposit": 50200.0,
-      "balance": 51625.39,
-      "equity": 51625.39,
-      "closed_pl": 1425.3900000000012,
-      "total_pl": 1425.3899999999994,
-      "roi_pct": 2.839422310756971,
-      "floating_pl": 0.0,
-      "open_count": 0,
+      "balance": 51477.53,
+      "equity": 51588.1,
+      "closed_pl": 1277.5300000000013,
+      "total_pl": 1388.0999999999985,
+      "roi_pct": 2.7651394422310727,
+      "floating_pl": 110.57,
+      "open_count": 1,
       "trades": [
+        {
+          "pos_id": 2194404628,
+          "time_raw": 1798124745,
+          "time": "2026-12-24 13:05",
+          "symbol": "BTCUSD",
+          "bot": "Donchian Slow BTCUSD H1",
+          "type": "BUY",
+          "volume": 0.39,
+          "price_open": 48172.04,
+          "price_close": 48531.47,
+          "sl": null,
+          "tp": null,
+          "profit": 131.07,
+          "profit_str": "+131.07 EUR",
+          "status": "FECHADA",
+          "ticket": "1765839278",
+          "magic": 111260,
+          "week_key": "2026-W52",
+          "week_label": "Semana 52 (21/Dec - 25/Dec 2026)",
+          "month_key": "2026-12",
+          "running_balance": 51486.47,
+          "running_equity": 51486.47
+        },
+        {
+          "pos_id": 2194404627,
+          "time_raw": 1798120334,
+          "time": "2026-12-24 11:52",
+          "symbol": "XNGUSD",
+          "bot": "Donchian Slow NatGas H1",
+          "type": "SELL",
+          "volume": 0.74,
+          "price_open": 3.468,
+          "price_close": 3.507,
+          "sl": null,
+          "tp": null,
+          "profit": -269.99,
+          "profit_str": "-269.99 EUR",
+          "status": "FECHADA",
+          "ticket": "1765746477",
+          "magic": 222260,
+          "week_key": "2026-W52",
+          "week_label": "Semana 52 (21/Dec - 25/Dec 2026)",
+          "month_key": "2026-12",
+          "running_balance": 51355.4,
+          "running_equity": 51355.4
+        },
+        {
+          "time": "2026-12-24 10:45",
+          "symbol": "EURUSD",
+          "bot": "FinBot EURUSD M15",
+          "type": "BUY",
+          "volume": 2.75,
+          "price_open": 1.06906,
+          "price_close": null,
+          "sl": 1.06799,
+          "tp": 1.07074,
+          "profit": 110.57,
+          "profit_str": "+110.57 EUR",
+          "running_balance": 51477.53,
+          "running_equity": 51588.1,
+          "status": "ABERTA",
+          "ticket": "2194503406",
+          "magic": 888151,
+          "week_key": "2026-W52",
+          "week_label": "Semana 52 (21/Dec - 25/Dec 2026)",
+          "time_raw": 1798116300
+        },
         {
           "pos_id": 2147715700,
           "time_raw": 1796952787,
@@ -13811,15 +13878,6 @@
           "total_profit": 2532.67
         },
         {
-          "bot": "Donchian Slow NatGas H1",
-          "magic": 222260,
-          "trades": 37,
-          "wins": 23,
-          "win_rate": 62.2,
-          "avg_profit": 46.19,
-          "total_profit": 1709.11
-        },
-        {
           "bot": "FinBot GBPUSD H1",
           "magic": 555123,
           "trades": 13,
@@ -13831,11 +13889,20 @@
         {
           "bot": "Donchian Slow BTCUSD H1",
           "magic": 111260,
-          "trades": 55,
-          "wins": 35,
-          "win_rate": 63.6,
-          "avg_profit": 26.18,
-          "total_profit": 1439.69
+          "trades": 56,
+          "wins": 36,
+          "win_rate": 64.3,
+          "avg_profit": 28.05,
+          "total_profit": 1570.76
+        },
+        {
+          "bot": "Donchian Slow NatGas H1",
+          "magic": 222260,
+          "trades": 38,
+          "wins": 23,
+          "win_rate": 60.5,
+          "avg_profit": 37.87,
+          "total_profit": 1439.12
         },
         {
           "bot": "ORB GBPUSD M15",
@@ -14111,18 +14178,12 @@
       "top_5": {
         "week": {
           "bots": [
-            "VolSqueeze XAGUSD M15",
-            "VolSqueeze Gold XAUUSD M15",
-            "Donchian Slow NatGas H1",
-            "FinBot GBPUSD H1",
-            "Donchian Slow BTCUSD H1"
+            "Donchian Slow BTCUSD H1",
+            "Donchian Slow NatGas H1"
           ],
           "profits": [
-            2926.08,
-            2532.67,
-            1709.11,
-            1645.46,
-            1439.69
+            131.07,
+            -269.99
           ]
         },
         "month": {
@@ -14134,7 +14195,7 @@
             "ORB XAGUSD M15"
           ],
           "profits": [
-            818.06,
+            949.13,
             396.57,
             329.48,
             323.23,
@@ -14145,50 +14206,44 @@
           "bots": [
             "VolSqueeze XAGUSD M15",
             "VolSqueeze Gold XAUUSD M15",
-            "Donchian Slow NatGas H1",
             "FinBot GBPUSD H1",
-            "Donchian Slow BTCUSD H1"
+            "Donchian Slow BTCUSD H1",
+            "Donchian Slow NatGas H1"
           ],
           "profits": [
             2926.08,
             2532.67,
-            1709.11,
             1645.46,
-            1439.69
+            1570.76,
+            1439.12
           ]
         }
       },
       "bottom_5": {
         "week": {
           "bots": [
-            "FinBot EURUSD M15",
-            "Donchian NatGas H1",
-            "FinBot GBPUSD M15",
-            "FinBot USDJPY M15",
-            "Donchian USDJPY M15"
+            "Donchian Slow NatGas H1",
+            "Donchian Slow BTCUSD H1"
           ],
           "profits": [
-            -1525.53,
-            -1508.63,
-            -1349.82,
-            -1338.15,
-            -1125.88
+            -269.99,
+            131.07
           ]
         },
         "month": {
           "bots": [
             "FinBot EURUSD M15",
             "VolSqueeze GBPUSD M15",
+            "Donchian Slow NatGas H1",
             "MeanRev Gold XAUUSD H1",
-            "VolSqueeze Gold XAUUSD M15",
-            "MeanRev XAGUSD H1"
+            "VolSqueeze Gold XAUUSD M15"
           ],
           "profits": [
             -585.93,
             -535.09,
+            -324.56,
             -288.28,
-            -265.27,
-            -264.89
+            -265.27
           ]
         },
         "all": {
