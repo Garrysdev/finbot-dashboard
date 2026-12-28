@@ -1,18 +1,41 @@
 {
-  "updated_at": "2026-12-28 17:15:54",
+  "updated_at": "2026-12-28 21:15:54",
   "accounts": {
     "53060439": {
       "login": 53060439,
       "currency": "EUR",
       "initial_deposit": 50200.0,
-      "balance": 51560.49,
-      "equity": 52185.04,
-      "closed_pl": 1360.4900000000011,
-      "total_pl": 1985.0400000000009,
-      "roi_pct": 3.954262948207173,
-      "floating_pl": 624.55,
-      "open_count": 4,
+      "balance": 51824.11,
+      "equity": 52127.16,
+      "closed_pl": 1624.1100000000013,
+      "total_pl": 1927.1600000000035,
+      "roi_pct": 3.8389641434263018,
+      "floating_pl": 303.05,
+      "open_count": 3,
       "trades": [
+        {
+          "pos_id": 2198237677,
+          "time_raw": 1798487673,
+          "time": "2026-12-28 17:54",
+          "symbol": "EURUSD",
+          "bot": "FinBot EURUSD M15",
+          "type": "SELL",
+          "volume": 2.06,
+          "price_open": 1.06827,
+          "price_close": 1.06687,
+          "sl": null,
+          "tp": null,
+          "profit": 256.92,
+          "profit_str": "+256.92 EUR",
+          "status": "FECHADA",
+          "ticket": "1769486343",
+          "magic": 888151,
+          "week_key": "2026-W53",
+          "week_label": "Semana 53 (28/Dec - 01/Jan 2027)",
+          "month_key": "2026-12",
+          "running_balance": 51826.78,
+          "running_equity": 51826.78
+        },
         {
           "time": "2026-12-28 15:00",
           "symbol": "XNGUSD",
@@ -23,10 +46,10 @@
           "price_close": null,
           "sl": 3.1491,
           "tp": null,
-          "profit": 163.1,
-          "profit_str": "+163.10 EUR",
-          "running_balance": 51560.49,
-          "running_equity": 52185.04,
+          "profit": 141.35,
+          "profit_str": "+141.35 EUR",
+          "running_balance": 51824.11,
+          "running_equity": 52127.16,
           "status": "ABERTA",
           "ticket": "2198784943",
           "magic": 222260,
@@ -79,27 +102,6 @@
           "month_key": "2026-12",
           "running_balance": 51176.41,
           "running_equity": 51176.41
-        },
-        {
-          "time": "2026-12-28 11:00",
-          "symbol": "EURUSD",
-          "bot": "FinBot EURUSD M15",
-          "type": "SELL",
-          "volume": 2.06,
-          "price_open": 1.06827,
-          "price_close": null,
-          "sl": 1.06699,
-          "tp": 1.06593,
-          "profit": 281.92,
-          "profit_str": "+281.92 EUR",
-          "running_balance": 51560.49,
-          "running_equity": 52185.04,
-          "status": "ABERTA",
-          "ticket": "2198237677",
-          "magic": 888151,
-          "week_key": "2026-W53",
-          "week_label": "Semana 53 (28/Dec - 01/Jan 2027)",
-          "time_raw": 1798462800
         },
         {
           "pos_id": 2197096192,
@@ -157,10 +159,10 @@
           "price_close": null,
           "sl": 1.07161,
           "tp": 1.06227,
-          "profit": 100.71,
-          "profit_str": "+100.71 EUR",
-          "running_balance": 51560.49,
-          "running_equity": 52185.04,
+          "profit": 97.75,
+          "profit_str": "+97.75 EUR",
+          "running_balance": 51824.11,
+          "running_equity": 52127.16,
           "status": "ABERTA",
           "ticket": "2197572962",
           "magic": 888123,
@@ -178,10 +180,10 @@
           "price_close": null,
           "sl": 3651.6,
           "tp": 3494.27,
-          "profit": 78.82,
-          "profit_str": "+78.82 EUR",
-          "running_balance": 51560.49,
-          "running_equity": 52185.04,
+          "profit": 64.73,
+          "profit_str": "+64.73 EUR",
+          "running_balance": 51824.11,
+          "running_equity": 52127.16,
           "status": "ABERTA",
           "ticket": "2197369985",
           "magic": 777123,
@@ -14414,6 +14416,15 @@
           "total_profit": -969.33
         },
         {
+          "bot": "FinBot EURUSD M15",
+          "magic": 888151,
+          "trades": 33,
+          "wins": 14,
+          "win_rate": 42.4,
+          "avg_profit": -31.2,
+          "total_profit": -1029.5
+        },
+        {
           "bot": "Donchian BTCUSD H1",
           "magic": 111250,
           "trades": 9,
@@ -14430,15 +14441,6 @@
           "win_rate": 41.7,
           "avg_profit": -93.82,
           "total_profit": -1125.88
-        },
-        {
-          "bot": "FinBot EURUSD M15",
-          "magic": 888151,
-          "trades": 32,
-          "wins": 13,
-          "win_rate": 40.6,
-          "avg_profit": -40.2,
-          "total_profit": -1286.42
         },
         {
           "bot": "FinBot USDJPY M15",
@@ -14472,10 +14474,12 @@
         "week": {
           "bots": [
             "Donchian Slow NatGas H1",
+            "FinBot EURUSD M15",
             "Donchian Slow BTCUSD H1"
           ],
           "profits": [
             663.04,
+            256.92,
             -398.97
           ]
         },
@@ -14516,27 +14520,29 @@
         "week": {
           "bots": [
             "Donchian Slow BTCUSD H1",
+            "FinBot EURUSD M15",
             "Donchian Slow NatGas H1"
           ],
           "profits": [
             -398.97,
+            256.92,
             663.04
           ]
         },
         "month": {
           "bots": [
             "VolSqueeze GBPUSD M15",
-            "FinBot EURUSD M15",
             "MeanRev Gold XAUUSD H1",
             "VolSqueeze Gold XAUUSD M15",
-            "MeanRev XAGUSD H1"
+            "MeanRev XAGUSD H1",
+            "FinBot Gold XAUUSD H1"
           ],
           "profits": [
             -535.09,
-            -346.82,
             -288.28,
             -265.27,
-            -264.89
+            -264.89,
+            -224.71
           ]
         },
         "all": {
@@ -14544,15 +14550,15 @@
             "Donchian NatGas H1",
             "FinBot GBPUSD M15",
             "FinBot USDJPY M15",
-            "FinBot EURUSD M15",
-            "Donchian USDJPY M15"
+            "Donchian USDJPY M15",
+            "Donchian BTCUSD H1"
           ],
           "profits": [
             -1508.63,
             -1349.82,
             -1338.15,
-            -1286.42,
-            -1125.88
+            -1125.88,
+            -1124.92
           ]
         }
       }
