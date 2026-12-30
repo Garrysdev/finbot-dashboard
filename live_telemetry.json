@@ -1,18 +1,41 @@
 {
-  "updated_at": "2026-12-29 21:17:26",
+  "updated_at": "2026-12-30 01:16:49",
   "accounts": {
     "53060439": {
       "login": 53060439,
       "currency": "EUR",
       "initial_deposit": 50200.0,
-      "balance": 51796.77,
-      "equity": 52080.79,
-      "closed_pl": 1596.7700000000011,
-      "total_pl": 1880.7900000000009,
-      "roi_pct": 3.7465936254980097,
-      "floating_pl": 284.02,
-      "open_count": 2,
+      "balance": 51988.48,
+      "equity": 52029.96,
+      "closed_pl": 1788.4800000000012,
+      "total_pl": 1829.9599999999991,
+      "roi_pct": 3.645338645418325,
+      "floating_pl": 41.48,
+      "open_count": 1,
       "trades": [
+        {
+          "pos_id": 2197369985,
+          "time_raw": 1798599242,
+          "time": "2026-12-30 00:54",
+          "symbol": "XAUUSD",
+          "bot": "FinBot Gold XAUUSD H1",
+          "type": "SELL",
+          "volume": 0.03,
+          "price_open": 3618.09,
+          "price_close": 3550.81,
+          "sl": null,
+          "tp": null,
+          "profit": 191.61,
+          "profit_str": "+191.61 EUR",
+          "status": "FECHADA",
+          "ticket": "1771804737",
+          "magic": 777123,
+          "week_key": "2026-W53",
+          "week_label": "Semana 53 (28/Dec - 01/Jan 2027)",
+          "month_key": "2026-12",
+          "running_balance": 51991.83,
+          "running_equity": 51991.83
+        },
         {
           "pos_id": 2201244067,
           "time_raw": 1798582423,
@@ -67,12 +90,12 @@
           "volume": 1.03,
           "price_open": 1.06339,
           "price_close": null,
-          "sl": 1.06603,
+          "sl": 1.06584,
           "tp": null,
-          "profit": 62.03,
-          "profit_str": "+62.03 EUR",
-          "running_balance": 51796.77,
-          "running_equity": 52080.79,
+          "profit": 41.48,
+          "profit_str": "+41.48 EUR",
+          "running_balance": 51988.48,
+          "running_equity": 52029.96,
           "status": "ABERTA",
           "ticket": "2201457897",
           "magic": 888350,
@@ -332,27 +355,6 @@
           "month_key": "2026-12",
           "running_balance": 51174.01,
           "running_equity": 51174.01
-        },
-        {
-          "time": "2026-12-28 02:00",
-          "symbol": "XAUUSD",
-          "bot": "FinBot Gold XAUUSD H1",
-          "type": "SELL",
-          "volume": 0.03,
-          "price_open": 3618.09,
-          "price_close": null,
-          "sl": 3550.73,
-          "tp": 3494.27,
-          "profit": 221.99,
-          "profit_str": "+221.99 EUR",
-          "running_balance": 51796.77,
-          "running_equity": 52080.79,
-          "status": "ABERTA",
-          "ticket": "2197369985",
-          "magic": 777123,
-          "week_key": "2026-W53",
-          "week_label": "Semana 53 (28/Dec - 01/Jan 2027)",
-          "time_raw": 1798430400
         },
         {
           "pos_id": 2196641127,
@@ -14426,6 +14428,15 @@
           "total_profit": 321.04
         },
         {
+          "bot": "FinBot Gold XAUUSD H1",
+          "magic": 777123,
+          "trades": 22,
+          "wins": 8,
+          "win_rate": 36.4,
+          "avg_profit": 10.97,
+          "total_profit": 241.32
+        },
+        {
           "bot": "Donchian EURUSD M15",
           "magic": 888250,
           "trades": 77,
@@ -14433,15 +14444,6 @@
           "win_rate": 53.2,
           "avg_profit": 1.95,
           "total_profit": 149.89
-        },
-        {
-          "bot": "FinBot Gold XAUUSD H1",
-          "magic": 777123,
-          "trades": 21,
-          "wins": 7,
-          "win_rate": 33.3,
-          "avg_profit": 2.37,
-          "total_profit": 49.71
         },
         {
           "bot": "FinBot XAGUSD M15",
@@ -14638,16 +14640,16 @@
           "bots": [
             "Donchian Slow NatGas H1",
             "FinBot EURUSD H1",
+            "FinBot Gold XAUUSD H1",
             "FinBot XAGUSD H1",
-            "FinBot EURUSD M15",
-            "ORB Gold XAUUSD M15"
+            "FinBot EURUSD M15"
           ],
           "profits": [
             902.85,
             359.58,
+            191.61,
             173.86,
-            -33.15,
-            -251.6
+            -33.15
           ]
         },
         "month": {
@@ -14739,11 +14741,11 @@
       "currency": "EUR",
       "initial_deposit": 1000.0,
       "balance": 849.27,
-      "equity": 849.87,
+      "equity": 849.68,
       "closed_pl": -150.73,
-      "total_pl": -150.13,
-      "roi_pct": -15.012999999999998,
-      "floating_pl": 0.6,
+      "total_pl": -150.32000000000005,
+      "roi_pct": -15.032000000000004,
+      "floating_pl": 0.41,
       "open_count": 1,
       "trades": [
         {
@@ -14754,12 +14756,12 @@
           "volume": 0.01,
           "price_open": 1.06339,
           "price_close": null,
-          "sl": 1.06603,
+          "sl": 1.06584,
           "tp": null,
-          "profit": 0.6,
-          "profit_str": "+0.60 EUR",
+          "profit": 0.41,
+          "profit_str": "+0.41 EUR",
           "running_balance": 849.27,
-          "running_equity": 849.87,
+          "running_equity": 849.68,
           "status": "ABERTA",
           "ticket": "2201458203",
           "magic": 888350,
