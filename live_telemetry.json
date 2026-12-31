@@ -1,18 +1,64 @@
 {
-  "updated_at": "2026-12-31 05:15:54",
+  "updated_at": "2026-12-31 09:15:54",
   "accounts": {
     "53060439": {
       "login": 53060439,
       "currency": "EUR",
       "initial_deposit": 50200.0,
-      "balance": 51417.21,
-      "equity": 51855.61,
-      "closed_pl": 1217.2100000000012,
-      "total_pl": 1655.6100000000006,
-      "roi_pct": 3.2980278884462164,
-      "floating_pl": 438.4,
+      "balance": 51756.65,
+      "equity": 52161.92,
+      "closed_pl": 1556.6500000000012,
+      "total_pl": 1961.9199999999983,
+      "roi_pct": 3.908207171314738,
+      "floating_pl": 405.27,
       "open_count": 2,
       "trades": [
+        {
+          "pos_id": 2205065089,
+          "time_raw": 1798711241,
+          "time": "2026-12-31 08:00",
+          "symbol": "GBPUSD",
+          "bot": "ORB GBPUSD M15",
+          "type": "SELL",
+          "volume": 1.69,
+          "price_open": 1.26868,
+          "price_close": 1.26735,
+          "sl": null,
+          "tp": null,
+          "profit": 201.78,
+          "profit_str": "+201.78 EUR",
+          "status": "FECHADA",
+          "ticket": "1774406898",
+          "magic": 555300,
+          "week_key": "2026-W53",
+          "week_label": "Semana 53 (28/Dec - 01/Jan 2027)",
+          "month_key": "2026-12",
+          "running_balance": 51760.0,
+          "running_equity": 51760.0
+        },
+        {
+          "pos_id": 2205042961,
+          "time_raw": 1798710518,
+          "time": "2026-12-31 07:48",
+          "symbol": "EURUSD",
+          "bot": "ORB EURUSD M15",
+          "type": "SELL",
+          "volume": 1.69,
+          "price_open": 1.0583,
+          "price_close": 1.05737,
+          "sl": null,
+          "tp": null,
+          "profit": 137.66,
+          "profit_str": "+137.66 EUR",
+          "status": "FECHADA",
+          "ticket": "1774391958",
+          "magic": 888300,
+          "week_key": "2026-W53",
+          "week_label": "Semana 53 (28/Dec - 01/Jan 2027)",
+          "month_key": "2026-12",
+          "running_balance": 51558.22,
+          "running_equity": 51558.22
+        },
         {
           "time": "2026-12-31 01:00",
           "symbol": "BTCUSD",
@@ -23,10 +69,10 @@
           "price_close": null,
           "sl": 49887.09,
           "tp": null,
-          "profit": 46.59,
-          "profit_str": "+46.59 EUR",
-          "running_balance": 51417.21,
-          "running_equity": 51855.61,
+          "profit": 7.6,
+          "profit_str": "+7.60 EUR",
+          "running_balance": 51756.65,
+          "running_equity": 52161.92,
           "status": "ABERTA",
           "ticket": "2204315152",
           "magic": 111260,
@@ -272,12 +318,12 @@
           "volume": 1.03,
           "price_open": 1.06339,
           "price_close": null,
-          "sl": 1.06165,
+          "sl": 1.06039,
           "tp": null,
-          "profit": 391.81,
-          "profit_str": "+391.81 EUR",
-          "running_balance": 51417.21,
-          "running_equity": 51855.61,
+          "profit": 397.67,
+          "profit_str": "+397.67 EUR",
+          "running_balance": 51756.65,
+          "running_equity": 52161.92,
           "status": "ABERTA",
           "ticket": "2201457897",
           "magic": 888350,
@@ -14538,6 +14584,15 @@
           "total_profit": 1645.46
         },
         {
+          "bot": "ORB GBPUSD M15",
+          "magic": 555300,
+          "trades": 24,
+          "wins": 20,
+          "win_rate": 83.3,
+          "avg_profit": 65.86,
+          "total_profit": 1580.56
+        },
+        {
           "bot": "FinBot EURUSD H1",
           "magic": 888123,
           "trades": 16,
@@ -14545,15 +14600,6 @@
           "win_rate": 62.5,
           "avg_profit": 90.59,
           "total_profit": 1449.47
-        },
-        {
-          "bot": "ORB GBPUSD M15",
-          "magic": 555300,
-          "trades": 23,
-          "wins": 19,
-          "win_rate": 82.6,
-          "avg_profit": 59.95,
-          "total_profit": 1378.78
         },
         {
           "bot": "Donchian Slow BTCUSD H1",
@@ -14585,11 +14631,11 @@
         {
           "bot": "ORB EURUSD M15",
           "magic": 888300,
-          "trades": 23,
-          "wins": 16,
-          "win_rate": 69.6,
-          "avg_profit": 14.99,
-          "total_profit": 344.77
+          "trades": 24,
+          "wins": 17,
+          "win_rate": 70.8,
+          "avg_profit": 20.1,
+          "total_profit": 482.43
         },
         {
           "bot": "VolSqueeze GBPUSD M15",
@@ -14822,29 +14868,29 @@
           "bots": [
             "Donchian Slow NatGas H1",
             "FinBot EURUSD H1",
+            "ORB GBPUSD M15",
             "FinBot Gold XAUUSD H1",
-            "FinBot XAGUSD H1",
-            "ORB GBPUSD M15"
+            "FinBot XAGUSD H1"
           ],
           "profits": [
             635.22,
             359.58,
+            357.56,
             191.61,
-            173.86,
-            155.78
+            173.86
           ]
         },
         "month": {
           "bots": [
-            "Donchian Slow BTCUSD H1",
             "ORB GBPUSD M15",
+            "Donchian Slow BTCUSD H1",
             "FinBot EURUSD H1",
             "FinBot GBPUSD H1",
             "FinBot XAGUSD H1"
           ],
           "profits": [
+            754.13,
             667.31,
-            552.35,
             359.58,
             323.23,
             162.35
@@ -14856,14 +14902,14 @@
             "VolSqueeze Gold XAUUSD M15",
             "Donchian Slow NatGas H1",
             "FinBot GBPUSD H1",
-            "FinBot EURUSD H1"
+            "ORB GBPUSD M15"
           ],
           "profits": [
             2926.08,
             2532.67,
             1797.87,
             1645.46,
-            1449.47
+            1580.56
           ]
         }
       },
@@ -14874,14 +14920,14 @@
             "ORB Gold XAUUSD M15",
             "FinBot EURUSD M15",
             "Donchian Slow BTCUSD H1",
-            "ORB GBPUSD M15"
+            "ORB EURUSD M15"
           ],
           "profits": [
             -523.91,
             -506.92,
             -231.95,
             -138.5,
-            155.78
+            137.66
           ]
         },
         "month": {
@@ -14922,14 +14968,60 @@
       "login": 53081018,
       "currency": "EUR",
       "initial_deposit": 1000.0,
-      "balance": 851.71,
-      "equity": 855.52,
-      "closed_pl": -148.29,
-      "total_pl": -144.48000000000002,
-      "roi_pct": -14.448000000000002,
-      "floating_pl": 3.81,
+      "balance": 855.71,
+      "equity": 859.57,
+      "closed_pl": -144.29,
+      "total_pl": -140.42999999999995,
+      "roi_pct": -14.042999999999994,
+      "floating_pl": 3.86,
       "open_count": 1,
       "trades": [
+        {
+          "pos_id": 2205065139,
+          "time_raw": 1798711241,
+          "time": "2026-12-31 08:00",
+          "symbol": "GBPUSD",
+          "bot": "ORB GBPUSD M15",
+          "type": "SELL",
+          "volume": 0.02,
+          "price_open": 1.26868,
+          "price_close": 1.26735,
+          "sl": null,
+          "tp": null,
+          "profit": 2.38,
+          "profit_str": "+2.38 EUR",
+          "status": "FECHADA",
+          "ticket": "1774406900",
+          "magic": 555300,
+          "week_key": "2026-W53",
+          "week_label": "Semana 53 (28/Dec - 01/Jan 2027)",
+          "month_key": "2026-12",
+          "running_balance": 855.74,
+          "running_equity": 855.74
+        },
+        {
+          "pos_id": 2205042969,
+          "time_raw": 1798710518,
+          "time": "2026-12-31 07:48",
+          "symbol": "EURUSD",
+          "bot": "ORB EURUSD M15",
+          "type": "SELL",
+          "volume": 0.02,
+          "price_open": 1.0583,
+          "price_close": 1.05737,
+          "sl": null,
+          "tp": null,
+          "profit": 1.62,
+          "profit_str": "+1.62 EUR",
+          "status": "FECHADA",
+          "ticket": "1774391934",
+          "magic": 888300,
+          "week_key": "2026-W53",
+          "week_label": "Semana 53 (28/Dec - 01/Jan 2027)",
+          "month_key": "2026-12",
+          "running_balance": 853.36,
+          "running_equity": 853.36
+        },
         {
           "pos_id": 2202560113,
           "time_raw": 1798643132,
@@ -14961,12 +15053,12 @@
           "volume": 0.01,
           "price_open": 1.06339,
           "price_close": null,
-          "sl": 1.06165,
+          "sl": 1.06039,
           "tp": null,
-          "profit": 3.81,
-          "profit_str": "+3.81 EUR",
-          "running_balance": 851.71,
-          "running_equity": 855.52,
+          "profit": 3.86,
+          "profit_str": "+3.86 EUR",
+          "running_balance": 855.71,
+          "running_equity": 859.57,
           "status": "ABERTA",
           "ticket": "2201458203",
           "magic": 888350,
@@ -19165,20 +19257,20 @@
         {
           "bot": "ORB GBPUSD M15",
           "magic": 555300,
-          "trades": 21,
-          "wins": 17,
-          "win_rate": 81.0,
-          "avg_profit": 0.76,
-          "total_profit": 15.92
+          "trades": 22,
+          "wins": 18,
+          "win_rate": 81.8,
+          "avg_profit": 0.83,
+          "total_profit": 18.3
         },
         {
           "bot": "ORB EURUSD M15",
           "magic": 888300,
-          "trades": 21,
-          "wins": 15,
-          "win_rate": 71.4,
-          "avg_profit": 0.03,
-          "total_profit": 0.72
+          "trades": 22,
+          "wins": 16,
+          "win_rate": 72.7,
+          "avg_profit": 0.11,
+          "total_profit": 2.34
         },
         {
           "bot": "ORB USDJPY M15",
@@ -19265,10 +19357,12 @@
       "top_5": {
         "week": {
           "bots": [
-            "ORB GBPUSD M15"
+            "ORB GBPUSD M15",
+            "ORB EURUSD M15"
           ],
           "profits": [
-            2.44
+            4.82,
+            1.62
           ]
         },
         "month": {
@@ -19277,8 +19371,8 @@
             "ORB EURUSD M15"
           ],
           "profits": [
-            7.36,
-            -1.06
+            9.74,
+            0.56
           ]
         },
         "all": {
@@ -19290,8 +19384,8 @@
             "Donchian Slow Oil H1"
           ],
           "profits": [
-            15.92,
-            0.72,
+            18.3,
+            2.34,
             -2.72,
             -10.08,
             -12.29
@@ -19301,10 +19395,12 @@
       "bottom_5": {
         "week": {
           "bots": [
+            "ORB EURUSD M15",
             "ORB GBPUSD M15"
           ],
           "profits": [
-            2.44
+            1.62,
+            4.82
           ]
         },
         "month": {
@@ -19313,8 +19409,8 @@
             "ORB GBPUSD M15"
           ],
           "profits": [
-            -1.06,
-            7.36
+            0.56,
+            9.74
           ]
         },
         "all": {
