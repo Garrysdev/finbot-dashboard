@@ -1,38 +1,84 @@
 {
-  "updated_at": "2026-12-30 21:15:54",
+  "updated_at": "2026-12-31 01:15:54",
   "accounts": {
     "53060439": {
       "login": 53060439,
       "currency": "EUR",
       "initial_deposit": 50200.0,
-      "balance": 51062.61,
-      "equity": 51565.63,
-      "closed_pl": 862.6100000000013,
-      "total_pl": 1365.6299999999974,
-      "roi_pct": 2.720378486055772,
-      "floating_pl": 503.02,
+      "balance": 51417.21,
+      "equity": 51869.72,
+      "closed_pl": 1217.2100000000012,
+      "total_pl": 1669.7200000000012,
+      "roi_pct": 3.326135458167333,
+      "floating_pl": 452.51,
       "open_count": 2,
       "trades": [
         {
-          "time": "2026-12-30 16:30",
+          "time": "2026-12-31 01:00",
+          "symbol": "BTCUSD",
+          "bot": "Donchian Slow BTCUSD H1",
+          "type": "BUY",
+          "volume": 0.25,
+          "price_open": 51016.11,
+          "price_close": null,
+          "sl": 49887.09,
+          "tp": null,
+          "profit": 112.4,
+          "profit_str": "+112.40 EUR",
+          "running_balance": 51417.21,
+          "running_equity": 51869.72,
+          "status": "ABERTA",
+          "ticket": "2204315152",
+          "magic": 111260,
+          "week_key": "2026-W53",
+          "week_label": "Semana 53 (28/Dec - 01/Jan 2027)",
+          "time_raw": 1798686000
+        },
+        {
+          "pos_id": 2204145949,
+          "time_raw": 1798684173,
+          "time": "2026-12-31 00:29",
+          "symbol": "BTCUSD",
+          "bot": "Donchian Slow BTCUSD H1",
+          "type": "BUY",
+          "volume": 0.28,
+          "price_open": 49595.05,
+          "price_close": 50580.97,
+          "sl": null,
+          "tp": null,
+          "profit": 260.47,
+          "profit_str": "+260.47 EUR",
+          "status": "FECHADA",
+          "ticket": "1773767283",
+          "magic": 111260,
+          "week_key": "2026-W53",
+          "week_label": "Semana 53 (28/Dec - 01/Jan 2027)",
+          "month_key": "2026-12",
+          "running_balance": 51420.56,
+          "running_equity": 51420.56
+        },
+        {
+          "pos_id": 2203613986,
+          "time_raw": 1798678876,
+          "time": "2026-12-30 23:01",
           "symbol": "EURUSD",
           "bot": "FinBot EURUSD M15",
           "type": "SELL",
           "volume": 1.79,
           "price_open": 1.06055,
-          "price_close": null,
-          "sl": 1.06206,
-          "tp": 1.05788,
-          "profit": 145.27,
-          "profit_str": "+145.27 EUR",
-          "running_balance": 51062.61,
-          "running_equity": 51565.63,
-          "status": "ABERTA",
-          "ticket": "2203613986",
+          "price_close": 1.05998,
+          "sl": null,
+          "tp": null,
+          "profit": 88.31,
+          "profit_str": "+88.31 EUR",
+          "status": "FECHADA",
+          "ticket": "1773670177",
           "magic": 888151,
           "week_key": "2026-W53",
           "week_label": "Semana 53 (28/Dec - 01/Jan 2027)",
-          "time_raw": 1798655400
+          "month_key": "2026-12",
+          "running_balance": 51160.09,
+          "running_equity": 51160.09
         },
         {
           "pos_id": 2202560050,
@@ -226,12 +272,12 @@
           "volume": 1.03,
           "price_open": 1.06339,
           "price_close": null,
-          "sl": 1.06323,
+          "sl": 1.0626,
           "tp": null,
-          "profit": 360.41,
-          "profit_str": "+360.41 EUR",
-          "running_balance": 51062.61,
-          "running_equity": 51565.63,
+          "profit": 340.11,
+          "profit_str": "+340.11 EUR",
+          "running_balance": 51417.21,
+          "running_equity": 51869.72,
           "status": "ABERTA",
           "ticket": "2201457897",
           "magic": 888350,
@@ -14510,6 +14556,15 @@
           "total_profit": 1378.78
         },
         {
+          "bot": "Donchian Slow BTCUSD H1",
+          "magic": 111260,
+          "trades": 63,
+          "wins": 39,
+          "win_rate": 61.9,
+          "avg_profit": 20.46,
+          "total_profit": 1288.94
+        },
+        {
           "bot": "Donchian H1 XAGUSD",
           "magic": 666270,
           "trades": 45,
@@ -14517,15 +14572,6 @@
           "win_rate": 60.0,
           "avg_profit": 26.54,
           "total_profit": 1194.47
-        },
-        {
-          "bot": "Donchian Slow BTCUSD H1",
-          "magic": 111260,
-          "trades": 62,
-          "wins": 38,
-          "win_rate": 61.3,
-          "avg_profit": 16.59,
-          "total_profit": 1028.47
         },
         {
           "bot": "FinBot XAGUSD H1",
@@ -14764,11 +14810,11 @@
         {
           "bot": "FinBot EURUSD M15",
           "magic": 888151,
-          "trades": 37,
-          "wins": 15,
-          "win_rate": 40.5,
-          "avg_profit": -43.42,
-          "total_profit": -1606.68
+          "trades": 38,
+          "wins": 16,
+          "win_rate": 42.1,
+          "avg_profit": -39.96,
+          "total_profit": -1518.37
         }
       ],
       "top_5": {
@@ -14790,15 +14836,15 @@
         },
         "month": {
           "bots": [
-            "ORB GBPUSD M15",
             "Donchian Slow BTCUSD H1",
+            "ORB GBPUSD M15",
             "FinBot EURUSD H1",
             "FinBot GBPUSD H1",
             "FinBot XAGUSD H1"
           ],
           "profits": [
+            667.31,
             552.35,
-            406.84,
             359.58,
             323.23,
             162.35
@@ -14826,15 +14872,15 @@
           "bots": [
             "ORB XAGUSD M15",
             "ORB Gold XAUUSD M15",
-            "Donchian Slow BTCUSD H1",
             "FinBot EURUSD M15",
+            "Donchian Slow BTCUSD H1",
             "ORB GBPUSD M15"
           ],
           "profits": [
             -523.91,
             -506.92,
-            -398.97,
-            -320.26,
+            -231.95,
+            -138.5,
             155.78
           ]
         },
@@ -14847,7 +14893,7 @@
             "VolSqueeze Gold XAUUSD M15"
           ],
           "profits": [
-            -667.08,
+            -578.77,
             -535.09,
             -369.98,
             -288.28,
@@ -14863,7 +14909,7 @@
             "Donchian USDJPY M15"
           ],
           "profits": [
-            -1606.68,
+            -1518.37,
             -1508.63,
             -1349.82,
             -1338.15,
@@ -14877,11 +14923,11 @@
       "currency": "EUR",
       "initial_deposit": 1000.0,
       "balance": 851.71,
-      "equity": 855.21,
+      "equity": 855.01,
       "closed_pl": -148.29,
-      "total_pl": -144.78999999999996,
-      "roi_pct": -14.478999999999997,
-      "floating_pl": 3.5,
+      "total_pl": -144.99,
+      "roi_pct": -14.499,
+      "floating_pl": 3.3,
       "open_count": 1,
       "trades": [
         {
@@ -14915,12 +14961,12 @@
           "volume": 0.01,
           "price_open": 1.06339,
           "price_close": null,
-          "sl": 1.06323,
+          "sl": 1.0626,
           "tp": null,
-          "profit": 3.51,
-          "profit_str": "+3.51 EUR",
+          "profit": 3.3,
+          "profit_str": "+3.30 EUR",
           "running_balance": 851.71,
-          "running_equity": 855.21,
+          "running_equity": 855.01,
           "status": "ABERTA",
           "ticket": "2201458203",
           "magic": 888350,
