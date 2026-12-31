@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-31 17:15:54",
+  "updated_at": "2026-12-31 21:15:57",
   "accounts": {
     "53060439": {
       "login": 53060439,
       "currency": "EUR",
       "initial_deposit": 50200.0,
       "balance": 51732.14,
-      "equity": 51810.64,
+      "equity": 51869.28,
       "closed_pl": 1532.1400000000012,
-      "total_pl": 1610.6399999999994,
-      "roi_pct": 3.2084462151394413,
-      "floating_pl": 78.5,
+      "total_pl": 1669.2799999999988,
+      "roi_pct": 3.3252589641434236,
+      "floating_pl": 137.14,
       "open_count": 1,
       "trades": [
         {
@@ -92,10 +92,10 @@
           "price_close": null,
           "sl": 1.27542,
           "tp": 1.2555,
-          "profit": 78.97,
-          "profit_str": "+78.97 EUR",
+          "profit": 137.14,
+          "profit_str": "+137.14 EUR",
           "running_balance": 51732.14,
-          "running_equity": 51810.64,
+          "running_equity": 51869.28,
           "status": "ABERTA",
           "ticket": "2205677849",
           "magic": 555123,
